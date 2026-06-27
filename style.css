@@ -1,0 +1,39 @@
+/* position static (padrão): não aceita valores de top, bottom, left, right */
+/* position relative: aceita valores de top, bottom, left, right */
+/* position absolute: posição absoluta a algum elemento pai, aceita valores de top, bottom, left, right */
+/* position fixed: posição fixa na tela, aceita valores de top, bottom, left, right */
+/* position sticky: posição que muda entre relative e fixed com base na posição do scroll, fixa o elemento só onde eu determinar */
+
+* {
+    width: 200vh;
+    height: 200vh;
+    margin: 0;
+    padding: 0;
+}
+
+.div_dad {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    position: relative;
+    margin: 30px;
+}
+
+.div_son {
+   background-color: blue;
+   width: 100px;
+   height: 100px;
+   position: relative;
+   top: 30px;
+   left: 30px;
+}
+
+.div_grandshild {
+   background-color: green;
+   width: 100px;
+   height: 100px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+}
